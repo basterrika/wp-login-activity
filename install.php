@@ -27,7 +27,7 @@ final class Activity_Installer {
             PRIMARY KEY (id),
             KEY idx_log_date (log_date),
             KEY idx_status_date (status, log_date)
-        ) ENGINE=InnoDB ROW_FORMAT=DYNAMIC $charset_collate") !== false;
+        ) ENGINE=InnoDB $charset_collate") !== false;
     }
 
     private static function create_attempts_table(): bool {
